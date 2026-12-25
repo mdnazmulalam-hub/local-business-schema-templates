@@ -1,0 +1,15 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Service",
+  "name": "Service Name",
+  "serviceType": "Service type",
+  "description": "One or two sentences that match the page.",
+  "url": "https://example.com/service/",
+  "areaServed": {
+    "@type": "City",
+    "name": "City"
+  },
+  "provider": {
+    "@id": "https://example.com/#business"
+  }
+}
